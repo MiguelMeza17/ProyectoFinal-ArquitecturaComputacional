@@ -1,0 +1,20 @@
+# Configuración mínima de Doxygen. Generar con:  doxygen Doxyfile
+# Los diagramas @dot necesitan Graphviz instalado (comando "dot").
+PROJECT_NAME           = "Control de acceso y confort termico"
+PROJECT_BRIEF          = "Proyecto final - Arquitectura Computacional - Arduino Mega 2560"
+OUTPUT_DIRECTORY       = docs
+OUTPUT_LANGUAGE        = Spanish
+INPUT                  = . README.md
+FILE_PATTERNS          = *.ino
+EXTENSION_MAPPING      = ino=C++
+USE_MDFILE_AS_MAINPAGE =
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = YES
+EXTRACT_ANON_NSPACES   = YES
+SOURCE_BROWSER         = YES
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+HAVE_DOT               = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+RECURSIVE              = NO

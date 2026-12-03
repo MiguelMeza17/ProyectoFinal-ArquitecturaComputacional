@@ -1,0 +1,622 @@
+{
+  "version": 1,
+  "author": "Proyecto final Arquitectura Computacional",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-mega",
+      "id": "mega",
+      "top": 260,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd",
+      "top": 60,
+      "left": 420,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-membrane-keypad",
+      "id": "keypad",
+      "top": -60,
+      "left": 800,
+      "attrs": {}
+    },
+    {
+      "type": "board-mfrc522",
+      "id": "rfid",
+      "top": 380,
+      "left": 620,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-rgb-led",
+      "id": "rgb",
+      "top": 40,
+      "left": 170,
+      "attrs": {
+        "common": "cathode"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzzer",
+      "top": 120,
+      "left": 40,
+      "attrs": {
+        "volume": "0.2"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnSalida",
+      "top": 170,
+      "left": 240,
+      "attrs": {
+        "color": "green",
+        "label": "Salida"
+      }
+    },
+    {
+      "type": "wokwi-relay-module",
+      "id": "rele",
+      "top": 300,
+      "left": -240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledVentilador",
+      "top": 380,
+      "left": -130,
+      "attrs": {
+        "color": "blue",
+        "label": "Ventilador"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rVentilador",
+      "top": 460,
+      "left": -140,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": 30,
+      "left": 300,
+      "attrs": {
+        "temperature": "26",
+        "humidity": "55"
+      }
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr",
+      "top": 0,
+      "left": -300,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "potPuerta",
+      "top": 0,
+      "left": -90,
+      "attrs": {
+        "label": "Puerta KY-035"
+      }
+    },
+    {
+      "type": "wokwi-breadboard",
+      "id": "bbTop",
+      "top": -250,
+      "left": -200,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "lcd:RS",
+      "mega:22",
+      "orange",
+      [
+        "v66.53",
+        "h-115.5",
+        "v20"
+      ]
+    ],
+    [
+      "lcd:E",
+      "mega:23",
+      "orange",
+      [
+        "v86.53"
+      ]
+    ],
+    [
+      "lcd:D4",
+      "mega:24",
+      "green",
+      [
+        "v101.53",
+        "h-187"
+      ]
+    ],
+    [
+      "lcd:D5",
+      "mega:25",
+      "green",
+      [
+        "v94.03",
+        "h-186.5"
+      ]
+    ],
+    [
+      "lcd:D6",
+      "mega:26",
+      "green",
+      [
+        "v111.53",
+        "h-206"
+      ]
+    ],
+    [
+      "lcd:D7",
+      "mega:27",
+      "green",
+      [
+        "v79.03",
+        "h-186.5",
+        "v26.75"
+      ]
+    ],
+    [
+      "keypad:R1",
+      "mega:30",
+      "purple",
+      [
+        "v34.5",
+        "h-539"
+      ]
+    ],
+    [
+      "keypad:R2",
+      "mega:32",
+      "purple",
+      [
+        "v42",
+        "h-549"
+      ]
+    ],
+    [
+      "keypad:R3",
+      "mega:34",
+      "purple",
+      [
+        "v52",
+        "h-558.5"
+      ]
+    ],
+    [
+      "keypad:R4",
+      "mega:36",
+      "purple",
+      [
+        "v62",
+        "h-568"
+      ]
+    ],
+    [
+      "keypad:C1",
+      "mega:38",
+      "gray",
+      [
+        "v72",
+        "h-577.5"
+      ]
+    ],
+    [
+      "keypad:C2",
+      "mega:40",
+      "gray",
+      [
+        "v89.5",
+        "h-587"
+      ]
+    ],
+    [
+      "keypad:C3",
+      "mega:42",
+      "gray",
+      [
+        "v99.5",
+        "h-596.75"
+      ]
+    ],
+    [
+      "keypad:C4",
+      "mega:44",
+      "gray",
+      [
+        "v82",
+        "h-577.5",
+        "v27.5",
+        "h-29"
+      ]
+    ],
+    [
+      "rfid:SDA",
+      "mega:53",
+      "blue",
+      [
+        "h-255.16"
+      ]
+    ],
+    [
+      "rfid:SCK",
+      "mega:52",
+      "blue",
+      [
+        "h-236.16",
+        "v-3.15",
+        "h-29"
+      ]
+    ],
+    [
+      "rfid:MOSI",
+      "mega:51",
+      "blue",
+      [
+        "h-228.66",
+        "v-28.25"
+      ]
+    ],
+    [
+      "rfid:MISO",
+      "mega:50",
+      "blue",
+      [
+        "h-221.16",
+        "v-42.35",
+        "h-44"
+      ]
+    ],
+    [
+      "rfid:RST",
+      "mega:9",
+      "blue",
+      [
+        "h-213.66",
+        "v-243.65",
+        "h-245"
+      ]
+    ],
+    [
+      "rfid:3.3V",
+      "mega:3.3V",
+      "red",
+      [
+        "h-471.16"
+      ]
+    ],
+    [
+      "rgb:R",
+      "mega:6",
+      "red",
+      [
+        "v173.5",
+        "h21.5"
+      ]
+    ],
+    [
+      "rgb:G",
+      "mega:7",
+      "green",
+      [
+        "v166",
+        "h-6.4"
+      ]
+    ],
+    [
+      "rgb:B",
+      "mega:8",
+      "blue",
+      [
+        "v158.5",
+        "h-20.7",
+        "v26.5"
+      ]
+    ],
+    [
+      "buzzer:2",
+      "mega:10",
+      "orange",
+      [
+        "h80.5"
+      ]
+    ],
+    [
+      "btnSalida:1.l",
+      "mega:2",
+      "green",
+      [
+        "h-5",
+        "v86"
+      ]
+    ],
+    [
+      "dht:SDA",
+      "mega:4",
+      "green",
+      [
+        "v112.6",
+        "h-105.5"
+      ]
+    ],
+    [
+      "rele:IN",
+      "mega:12",
+      "orange",
+      [
+        "h-5",
+        "v-80.9",
+        "h383"
+      ]
+    ],
+    [
+      "ldr:AO",
+      "mega:A1",
+      "green",
+      [
+        "h35.5",
+        "v342",
+        "h90",
+        "v65",
+        "h220.5"
+      ]
+    ],
+    [
+      "potPuerta:SIG",
+      "mega:A3",
+      "green",
+      [
+        "v391.5",
+        "h288.25"
+      ]
+    ],
+    [
+      "rfid:GND",
+      "mega:GND.4",
+      "black",
+      [
+        "h-263.66",
+        "v-37.8"
+      ]
+    ],
+    [
+      "mega:5V.1",
+      "bbTop:bp.46",
+      "red",
+      [
+        "v-331.7"
+      ]
+    ],
+    [
+      "mega:GND.1",
+      "bbTop:bn.25",
+      "black",
+      [
+        "v-322.7"
+      ]
+    ],
+    [
+      "lcd:VSS",
+      "bbTop:bn.50",
+      "black",
+      [
+        "v6.53",
+        "h-49.2"
+      ]
+    ],
+    [
+      "lcd:V0",
+      "bbTop:bn.48",
+      "black",
+      [
+        "v14.03",
+        "h-87.9"
+      ]
+    ],
+    [
+      "lcd:RW",
+      "bbTop:bn.46",
+      "black",
+      [
+        "v21.53",
+        "h-123",
+        "v-266.2"
+      ]
+    ],
+    [
+      "lcd:K",
+      "bbTop:bn.44",
+      "black",
+      [
+        "v29.03",
+        "h-221",
+        "v-260",
+        "h-39.4"
+      ]
+    ],
+    [
+      "buzzer:1",
+      "bbTop:bn.21",
+      "black",
+      [
+        "h-29.5",
+        "v-244",
+        "h38.9"
+      ]
+    ],
+    [
+      "rgb:COM",
+      "bbTop:bn.31",
+      "black",
+      [
+        "v21",
+        "h24.5",
+        "v-155",
+        "h-20.9"
+      ]
+    ],
+    [
+      "btnSalida:2.l",
+      "bbTop:bn.36",
+      "black",
+      [
+        "h-12.5",
+        "v-242",
+        "h21.7"
+      ]
+    ],
+    [
+      "dht:GND",
+      "bbTop:bn.42",
+      "black",
+      [
+        "v5.1",
+        "h-46.3",
+        "v-190",
+        "h18.9"
+      ]
+    ],
+    [
+      "rele:GND",
+      "bbTop:bn.1",
+      "black",
+      [
+        "h-62.5",
+        "v-369",
+        "h148.5"
+      ]
+    ],
+    [
+      "ldr:GND",
+      "bbTop:bn.4",
+      "black",
+      [
+        "h5.5",
+        "v-79.7"
+      ]
+    ],
+    [
+      "potPuerta:GND",
+      "bbTop:bn.8",
+      "black",
+      [
+        "v9",
+        "h-39",
+        "v-117.5",
+        "h22.8"
+      ]
+    ],
+    [
+      "lcd:VDD",
+      "bbTop:bp.50",
+      "red",
+      [
+        "v36.53",
+        "h-51.5",
+        "v-291.2"
+      ]
+    ],
+    [
+      "lcd:A",
+      "bbTop:bp.48",
+      "red",
+      [
+        "v44.03",
+        "h-169",
+        "v-275",
+        "h-30",
+        "v-23.7"
+      ]
+    ],
+    [
+      "dht:VCC",
+      "bbTop:bp.42",
+      "red",
+      [
+        "v10.1",
+        "h-25",
+        "v-187.5",
+        "h22.5",
+        "v-31.2"
+      ]
+    ],
+    [
+      "rele:VCC",
+      "bbTop:bp.1",
+      "red",
+      [
+        "h-70",
+        "v-382.7"
+      ]
+    ],
+    [
+      "rele:COM",
+      "bbTop:bp.4",
+      "red",
+      [
+        "h16",
+        "v-390",
+        "h-15.2"
+      ]
+    ],
+    [
+      "ldr:VCC",
+      "bbTop:bp.6",
+      "red",
+      [
+        "h35.5",
+        "v-79.7"
+      ]
+    ],
+    [
+      "potPuerta:VCC",
+      "bbTop:bp.11",
+      "red",
+      [
+        "v9",
+        "h36",
+        "v-110",
+        "h-37.5",
+        "v-31.2"
+      ]
+    ],
+    [
+      "rele:NO",
+      "ledVentilador:A",
+      "blue",
+      []
+    ],
+    [
+      "ledVentilador:C",
+      "rVentilador:1",
+      "black",
+      []
+    ],
+    [
+      "rVentilador:2",
+      "bbTop:bn.2",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,8 @@
+# Librerias del proyecto en Wokwi (Average y StateMachineLib van como archivos dentro del proyecto)
+Keypad
+LiquidCrystal
+LiquidMenu
+MFRC522
+AsyncTaskLib
+DHT sensor library
+Adafruit Unified Sensor
